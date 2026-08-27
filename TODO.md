@@ -1,0 +1,6 @@
+# Project TODOs
+
+- [ ] 1. **User Profile**: A profile consisting of user details such as name, educations (main stream), interests, experience level, completed courses, and objectives. Keep the user data in a `json` file in the backend and have an endpoint to retrieve/update the json file. The contents of this json file should be read and sent to the model.
+- [ ] 2. **Projects and Resources**: The chat must also suggest a few projects and learning resources along with the learning path. The learning path must also display a list of prerequisites if necessary. Make the frontend and backend adapt to this.
+- [ ] 3. **Add to Dashboard Button**: At the end of each response from the LLM, add a button to "add the learning path to the dashboard". Ensure the database has a collection to store dashboard page details (currently paths are auto-saved; this would require an explicit user action).
+- [ ] 4. **Persist Chat State**: The chats are disappearing if switching between the tabs. Use browser storage (e.g., `sessionStorage`) to store the data, so they must disappear only when the page is refreshed.
